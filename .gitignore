@@ -1,0 +1,10 @@
+# 本檔案用途：排除本機設定、虛擬環境、暫存檔與執行紀錄。
+.venv/
+Prompt.md
+.env
+**pycache**/
+__pycache__/
+*.pyc
+*.py[cod]
+logs/
+temp/
